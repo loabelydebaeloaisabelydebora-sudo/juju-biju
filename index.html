@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>jujubiju | Bijuterias com Estilo</title>
+
+  <!-- Bootstrap 5 CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <!-- AOS (animações de scroll) -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+    <div class="container">
+      <a class="navbar-brand" href="#inicio">
+        <span class="brand-logo">jujubiju</span>
+        <span class="brand-dot">✦</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="toggler-icon"><i class="bi bi-list"></i></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-center gap-lg-2">
+          <li class="nav-item"><a class="nav-link" href="#inicio">Início</a></li>
+          <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+          <li class="nav-item"><a class="nav-link" href="#produtos">Produtos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#depoimentos">Depoimentos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+          <li class="nav-item ms-lg-3">
+            <a class="btn btn-agendar" href="#agendamento">Agendar</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <section id="inicio" class="hero-section">
+    <div class="hero-bg-shapes">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+      <div class="shape shape-3"></div>
+    </div>
+    <div class="container h-100">
+      <div class="row h-100 align-items-center">
+        <div class="col-lg-6 hero-text" data-aos="fade-right" data-aos-duration="900">
+          <p class="hero-eyebrow">✦ Nova Coleção 2025</p>
+          <h1 class="hero-title">Realce sua<br/><em>beleza</em> com<br/>jujubiju</h1>
+          <p class="hero-subtitle">Bijuterias exclusivas que contam a sua história. Peças delicadas, sofisticadas e feitas para brilhar.</p>
+          <div class="hero-actions">
+            <a href="#agendamento" class="btn btn-primary-custom me-3">
+              <i class="bi bi-whatsapp me-2"></i>Agendar pelo WhatsApp
+            </a>
+            <a href="#produtos" class="btn btn-outline-custom">Ver Coleção</a>
+          </div>
+        </div>
+        <div class="col-lg-6 hero-visual" data-aos="fade-left" data-aos-duration="900" data-aos-delay="200">
+          <div class="hero-image-frame">
+            <div class="hero-image-inner">
+              <div class="hero-placeholder-art">
+                <div class="art-ring ring-1"></div>
+                <div class="art-ring ring-2"></div>
+                <div class="art-ring ring-3"></div>
+                <div class="art-gem gem-1"><i class="bi bi-gem"></i></div>
+                <div class="art-gem gem-2"><i class="bi bi-gem"></i></div>
+                <div class="art-gem gem-3"><i class="bi bi-stars"></i></div>
+                <div class="art-center-piece">
+                  <span>juju<br/>biju</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Role para baixo</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ========== SOBRE ========== -->
+  <section id="sobre" class="sobre-section">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-5" data-aos="fade-right">
+          <div class="sobre-visual">
+            <div class="sobre-badge">✦ Desde 2019</div>
+            <div class="sobre-art">
+              <div class="sobre-art-inner">
+                <i class="bi bi-gem display-1"></i>
+                <p>Beleza que encanta</p>
+              </div>
+            </div>
+            <div class="sobre-stat-card">
+              <span class="stat-number">500+</span>
+              <span class="stat-label">Clientes felizes</span>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-7" data-aos="fade-left" data-aos-delay="150">
+          <div class="section-label">Sobre nós</div>
+          <h2 class="section-title">Mais do que bijuterias,<br/><em>é expressão pessoal</em></h2>
+          <p class="section-text">A jujubiju nasceu da paixão por peças que contam histórias. Cada bijuteria é cuidadosamente escolhida para refletir elegância, personalidade e estilo único.</p>
+          <p class="section-text">Acreditamos que toda mulher merece se sentir especial — e que os acessórios certos fazem toda a diferença em qualquer look.</p>
+          <div class="sobre-pilares row g-3 mt-4">
+            <div class="col-4">
+              <div class="pilar-item">
+                <i class="bi bi-award"></i>
+                <span>Qualidade</span>
+              </div>
+            </div>
+            <div class="col-4">
+              <div class="pilar-item">
+                <i class="bi bi-palette"></i>
+                <span>Estilo</span>
+              </div>
+            </div>
+            <div class="col-4">
+              <div class="pilar-item">
+                <i class="bi bi-heart"></i>
+                <span>Exclusividade</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PRODUTOS ========== -->
+  <section id="produtos" class="produtos-section">
+    <div class="container">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <div class="section-label">Coleção</div>
+        <h2 class="section-title">Nossas <em>Peças</em> em Destaque</h2>
+        <p class="section-subtitle">Descubra bijuterias que combinam com você</p>
+      </div>
+
+      <div class="row g-4">
+        <!-- Produto 1 -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="0">
+          <div class="produto-card">
+            <div class="produto-img">
+              <div class="produto-art" style="--art-color: #9b59b6;">
+                <i class="bi bi-gem"></i>
+              </div>
+              <div class="produto-badge-tag">Mais Vendido</div>
+            </div>
+            <div class="produto-body">
+              <h5 class="produto-nome">Colar Delicado Pérola</h5>
+              <p class="produto-desc">Colar fino com pingente de pérola sintética, banhado a ouro. Perfeito para o dia a dia ou ocasiões especiais.</p>
+              <a href="#agendamento" class="btn btn-produto">
+                <i class="bi bi-heart me-2"></i>Tenho interesse
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Produto 2 -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+          <div class="produto-card">
+            <div class="produto-img">
+              <div class="produto-art" style="--art-color: #6c63d4;">
+                <i class="bi bi-circle"></i>
+              </div>
+              <div class="produto-badge-tag novo">Novo</div>
+            </div>
+            <div class="produto-body">
+              <h5 class="produto-nome">Brinco Argola Resinada</h5>
+              <p class="produto-desc">Argolas leves com detalhes em resina colorida. Versáteis e cheias de personalidade para qualquer ocasião.</p>
+              <a href="#agendamento" class="btn btn-produto">
+                <i class="bi bi-heart me-2"></i>Tenho interesse
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Produto 3 -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+          <div class="produto-card">
+            <div class="produto-img">
+              <div class="produto-art" style="--art-color: #c39bd3;">
+                <i class="bi bi-stars"></i>
+              </div>
+            </div>
+            <div class="produto-body">
+              <h5 class="produto-nome">Pulseira Charm Dourada</h5>
+              <p class="produto-desc">Pulseira delicada com mini-charms de zircônia. Uma peça charmosa que vai conquistar seu coração.</p>
+              <a href="#agendamento" class="btn btn-produto">
+                <i class="bi bi-heart me-2"></i>Tenho interesse
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Produto 4 -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="0">
+          <div class="produto-card">
+            <div class="produto-img">
+              <div class="produto-art" style="--art-color: #7d5ba6;">
+                <i class="bi bi-diamond"></i>
+              </div>
+              <div class="produto-badge-tag">Exclusivo</div>
+            </div>
+            <div class="produto-body">
+              <h5 class="produto-nome">Anel Ajustável Floral</h5>
+              <p class="produto-desc">Anel com design floral delicado em metal dourado. Ajustável e elegante para qualquer tamanho de dedo.</p>
+              <a href="#agendamento" class="btn btn-produto">
+                <i class="bi bi-heart me-2"></i>Tenho interesse
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Produto 5 -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+          <div class="produto-card">
+            <div class="produto-img">
+              <div class="produto-art" style="--art-color: #5b4ecf;">
+                <i class="bi bi-lightning"></i>
+              </div>
+            </div>
+            <div class="produto-body">
+              <h5 class="produto-nome">Tornozeleira Boho</h5>
+              <p class="produto-desc">Tornozeleira em estilo boho com cristais e miçangas. Leveza e charme para seus looks de verão.</p>
+              <a href="#agendamento" class="btn btn-produto">
+                <i class="bi bi-heart me-2"></i>Tenho interesse
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Produto 6 -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+          <div class="produto-card">
+            <div class="produto-img">
+              <div class="produto-art" style="--art-color: #a855c4;">
+                <i class="bi bi-moon-stars"></i>
+              </div>
+              <div class="produto-badge-tag novo">Novo</div>
+            </div>
+            <div class="produto-body">
+              <h5 class="produto-nome">Conjunto Lua e Estrelas</h5>
+              <p class="produto-desc">Conjunto de colar + brinco com tema celestial. Para quem ama o universo e quer brilhar como as estrelas.</p>
+              <a href="#agendamento" class="btn btn-produto">
+                <i class="bi bi-heart me-2"></i>Tenho interesse
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== DEPOIMENTOS ========== -->
+  <section id="depoimentos" class="depoimentos-section">
+    <div class="container">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <div class="section-label">Depoimentos</div>
+        <h2 class="section-title">O que nossas <em>clientes</em> dizem</h2>
+      </div>
+
+      <div id="depoimentosCarousel" class="carousel slide" data-bs-ride="carousel" data-aos="fade-up" data-aos-delay="150">
+        <div class="carousel-inner">
+
+          <!-- Slide 1 - 3 depoimentos desktop / 1 mobile -->
+          <div class="carousel-item active">
+            <div class="row g-4 justify-content-center">
+              <div class="col-md-4">
+                <div class="depo-card">
+                  <div class="depo-stars">★★★★★</div>
+                  <p class="depo-text">"Comprei o colar de pérola e me apaixonei! A qualidade é incrível e entregou super rápido. Já indiquei para todas as minhas amigas!"</p>
+                  <div class="depo-author">
+                    <div class="depo-avatar">M</div>
+                    <div>
+                      <strong>Mariana Costa</strong>
+                      <span>Cliente desde 2022</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4 d-none d-md-block">
+                <div class="depo-card featured">
+                  <div class="depo-stars">★★★★★</div>
+                  <p class="depo-text">"A jujubiju tem as peças mais lindas que já vi! O conjunto lua e estrelas que comprei recebe elogios toda vez que uso. Simplesmente amei!"</p>
+                  <div class="depo-author">
+                    <div class="depo-avatar">A</div>
+                    <div>
+                      <strong>Ana Beatriz Lima</strong>
+                      <span>Cliente desde 2021</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4 d-none d-md-block">
+                <div class="depo-card">
+                  <div class="depo-stars">★★★★★</div>
+                  <p class="depo-text">"Atendimento excepcional e peças únicas! A pulseira charm dourada é minha favorita. Já é a terceira vez que compro e sempre fico encantada."</p>
+                  <div class="depo-author">
+                    <div class="depo-avatar">J</div>
+                    <div>
+                      <strong>Juliana Ferreira</strong>
+                      <span>Cliente desde 2023</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 2 -->
+          <div class="carousel-item">
+            <div class="row g-4 justify-content-center">
+              <div class="col-md-4">
+                <div class="depo-card">
+                  <div class="depo-stars">★★★★★</div>
+                  <p class="depo-text">"Presente perfeito para minha filha! Ela amou os brincos argola e já usa toda semana. A qualidade é muito boa para o preço. Super recomendo!"</p>
+                  <div class="depo-author">
+                    <div class="depo-avatar">R</div>
+                    <div>
+                      <strong>Roberta Alves</strong>
+                      <span>Cliente desde 2023</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4 d-none d-md-block">
+                <div class="depo-card featured">
+                  <div class="depo-stars">★★★★★</div>
+                  <p class="depo-text">"Melhor loja de bijus que conheço! Cada peça é especial e o atendimento é muito carinhoso. A tornozeleira boho que comprei é linda demais!"</p>
+                  <div class="depo-author">
+                    <div class="depo-avatar">C</div>
+                    <div>
+                      <strong>Carolina Mendes</strong>
+                      <span>Cliente desde 2020</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4 d-none d-md-block">
+                <div class="depo-card">
+                  <div class="depo-stars">★★★★★</div>
+                  <p class="depo-text">"Descobri a jujubiju pelo Instagram e não me arrependo nada! O anel floral é lindo e combina com tudo. Sem dúvida vou comprar mais peças!"</p>
+                  <div class="depo-author">
+                    <div class="depo-avatar">F</div>
+                    <div>
+                      <strong>Fernanda Souza</strong>
+                      <span>Cliente desde 2024</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Controles -->
+        <div class="carousel-controls">
+          <button class="carousel-control-prev-custom" type="button" data-bs-target="#depoimentosCarousel" data-bs-slide="prev">
+            <i class="bi bi-arrow-left"></i>
+          </button>
+          <div class="carousel-indicators-custom">
+            <button type="button" data-bs-target="#depoimentosCarousel" data-bs-slide-to="0" class="active"></button>
+            <button type="button" data-bs-target="#depoimentosCarousel" data-bs-slide-to="1"></button>
+          </div>
+          <button class="carousel-control-next-custom" type="button" data-bs-target="#depoimentosCarousel" data-bs-slide="next">
+            <i class="bi bi-arrow-right"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== AGENDAMENTO ========== -->
+  <section id="agendamento" class="agendamento-section">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-8" data-aos="fade-up">
+          <div class="agendamento-card">
+            <div class="text-center mb-5">
+              <div class="section-label light">Agendamento</div>
+              <h2 class="section-title light">Agende seu <em>atendimento</em></h2>
+              <p class="section-subtitle light">Preencha o formulário e entraremos em contato pelo WhatsApp</p>
+            </div>
+
+            <div id="agendamentoForm">
+              <div class="row g-4">
+                <div class="col-md-6">
+                  <div class="form-group-custom">
+                    <label for="nomeCliente">Nome completo *</label>
+                    <input type="text" id="nomeCliente" class="form-control custom-input" placeholder="Seu nome" />
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <div class="form-group-custom">
+                    <label for="telefoneCliente">Telefone/WhatsApp *</label>
+                    <input type="tel" id="telefoneCliente" class="form-control custom-input" placeholder="(00) 00000-0000" />
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <div class="form-group-custom">
+                    <label for="produtoInteresse">Produto de interesse *</label>
+                    <select id="produtoInteresse" class="form-select custom-input">
+                      <option value="">Selecione um produto</option>
+                      <option>Colar Delicado Pérola</option>
+                      <option>Brinco Argola Resinada</option>
+                      <option>Pulseira Charm Dourada</option>
+                      <option>Anel Ajustável Floral</option>
+                      <option>Tornozeleira Boho</option>
+                      <option>Conjunto Lua e Estrelas</option>
+                      <option>Outros / Quero ver mais opções</option>
+                    </select>
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <div class="form-group-custom">
+                    <label for="dataDesejada">Data desejada *</label>
+                    <input type="date" id="dataDesejada" class="form-control custom-input" />
+                  </div>
+                </div>
+                <div class="col-12">
+                  <div class="form-group-custom">
+                    <label for="mensagemAdicional">Mensagem adicional (opcional)</label>
+                    <textarea id="mensagemAdicional" class="form-control custom-input" rows="3" placeholder="Escreva aqui qualquer informação adicional..."></textarea>
+                  </div>
+                </div>
+                <div class="col-12 text-center">
+                  <div id="formError" class="form-error-msg d-none"></div>
+                  <button type="button" class="btn btn-whatsapp-submit" onclick="enviarWhatsApp()">
+                    <i class="bi bi-whatsapp me-2"></i>Agendar via WhatsApp
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer id="contato" class="footer-section">
+    <div class="container">
+      <div class="row g-5 align-items-start">
+        <!-- Marca -->
+        <div class="col-lg-4">
+          <div class="footer-brand">
+            <span class="brand-logo">jujubiju</span>
+            <span class="brand-dot">✦</span>
+          </div>
+          <p class="footer-tagline">Bijuterias que realçam sua beleza e contam sua história.</p>
+          <div class="footer-social">
+            <a href="https://wa.me/5583900000000" target="_blank" class="social-btn whatsapp">
+              <i class="bi bi-whatsapp"></i>
+            </a>
+            <a href="https://instagram.com/jujubiju.bijus" target="_blank" class="social-btn instagram">
+              <i class="bi bi-instagram"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Links rápidos -->
+        <div class="col-6 col-lg-2 offset-lg-1">
+          <h6 class="footer-heading">Links</h6>
+          <ul class="footer-links">
+            <li><a href="#inicio">Início</a></li>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#produtos">Produtos</a></li>
+            <li><a href="#depoimentos">Depoimentos</a></li>
+          </ul>
+        </div>
+
+        <!-- Contato -->
+        <div class="col-6 col-lg-3">
+          <h6 class="footer-heading">Contato</h6>
+          <ul class="footer-links">
+            <li>
+              <i class="bi bi-whatsapp me-2"></i>
+              <a href="https://wa.me/5583900000000" target="_blank">(83) 90000-0000</a>
+            </li>
+            <li>
+              <i class="bi bi-instagram me-2"></i>
+              <a href="https://instagram.com/jujubiju.bijus" target="_blank">@jujubiju.bijus</a>
+            </li>
+            <li>
+              <i class="bi bi-geo-alt me-2"></i>
+              <span>Queimadas, Paraíba - BR</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- CTA -->
+        <div class="col-lg-2">
+          <h6 class="footer-heading">Agendar</h6>
+          <a href="#agendamento" class="btn btn-agendar-footer">
+            <i class="bi bi-calendar2-heart me-2"></i>Agendar agora
+          </a>
+        </div>
+      </div>
+
+      <hr class="footer-divider" />
+      <div class="footer-bottom">
+        <p>© 2025 jujubiju. Todos os direitos reservados.</p>
+        <p class="footer-credits">Feito com <i class="bi bi-heart-fill"></i> para quem ama bijuterias</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========== BOTÃO FLUTUANTE WHATSAPP ========== -->
+  <a href="https://wa.me/5583900000000?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20jujubiju%20e%20gostaria%20de%20saber%20mais!" target="_blank" class="whatsapp-float" title="Fale conosco no WhatsApp">
+    <i class="bi bi-whatsapp"></i>
+  </a>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- AOS JS -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
